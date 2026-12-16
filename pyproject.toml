@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-handoff"
+version = "0.1.0"
+description = "Universal multi-agent session continuity CLI & stdio MCP server — switch between Claude Code, Antigravity, Codex, Cursor, and ChatGPT without restarting from Step 1."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+keywords = ["ai-agents", "claude-code", "codex", "cursor", "antigravity", "mcp", "handoff", "cli"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Build Tools",
+]
+
+[project.urls]
+Homepage = "https://github.com/ab069/agent-handoff"
+Repository = "https://github.com/ab069/agent-handoff"
+Issues = "https://github.com/ab069/agent-handoff/issues"
+
+[project.scripts]
+agent-handoff = "agent_handoff:main"
+
+[tool.setuptools]
+py-modules = ["agent_handoff"]
